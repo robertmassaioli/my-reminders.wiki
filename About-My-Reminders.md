@@ -1,19 +1,22 @@
-My Reminders was primarily written by three Atlassian developers. Here are some fun facts
-about this service:
+## About My Reminders
 
- - The service runs on Atlassian via the [Forge platform][1]. Your data never leaves.
- - Reminders are sent through Jira; the app needs to write access to Jira to send these reminders.
+My Reminders is a Jira app designed to help users never forget important issues. Here are some key details about this service:
 
-If you want to see the service improved, or you want to raise a bug, then please [raise an issue for
-us][2].
+ - The service is built as a modern web application with a React frontend and backend API
+ - The app integrates directly with Jira Cloud instances to provide seamless reminder functionality
+ - Reminders are delivered through Jira notifications, requiring appropriate permissions to send notifications
+ - **Data never leaves the Atlassian platform** - All reminder data is stored and processed within Atlassian's infrastructure
+ - The app achieves the **"Runs on Atlassian" badge**, ensuring maximum security and compliance
+ - The service stores minimal data required for reminder functionality while maintaining user privacy
 
-### Developers
+This app was developed to solve the common problem of issues being forgotten when they don't receive regular updates, providing a proactive solution for issue management while maintaining the highest security standards.
 
- - [Robert Massaioli][3] (rmassaioli@atlassian.com)
- - Avi Knoll (aknoll@atlassian.com)
- - Eero Kaukonen (ekaukonen@atlassian.com)
+### Support and Feedback
 
+You can report bugs or suggest new features directly at: https://github.com/robertmassaioli/my-reminders/issues
 
- [1]: https://developer.atlassian.com/platform/forge/
- [2]: /redirect/raise-issue
- [3]: https://twitter.com/echo_rm
+This GitHub repository is actively monitored by the development team for issue reports and feature requests.
+
+### Technical Details
+
+The application follows modern web development practices and integrates with Jira's APIs to provide reliable reminder functionality while respecting user permissions and data security.
